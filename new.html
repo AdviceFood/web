@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Analysis</title>
+    <title>New analysis</title>
 
     <link rel="stylesheet" href="styles/style.css" />
 
@@ -1079,75 +1079,6 @@
         cursor: pointer;
       }
 
-      @media screen and (min-width: 2250px) {
-        .analyze__photo--wrapper {
-          width: 450px;
-        }
-
-        .analyze--dish h1 {
-          font-size: 3rem;
-        }
-
-        .analyze--dish p {
-          font-size: 1.375rem;
-        }
-
-        .analyze__utility--container .utility--diag {
-          width: 150px;
-          height: 150px;
-          font-size: 3rem;
-        }
-
-        .utility--title h2 {
-          font-size: 2rem;
-        }
-
-        .utility--info p {
-          font-size: 1.5rem;
-          margin-top: 5px;
-        }
-
-        .cal--total strong {
-          font-size: 1.75rem;
-        }
-
-        .analyze--calories strong span {
-          font-size: 1.25rem;
-        }
-
-        .cal--flex strong {
-          font-size: 1.5rem;
-        }
-
-        .cal--flex {
-          margin-top: 20px;
-        }
-
-        .analyze--dish {
-          margin-bottom: 30px;
-        }
-
-        .analyze__photo--comment h3 {
-          font-size: 1.5rem;
-        }
-
-        .analyze__photo--comment p {
-          font-size: 1.25rem;
-        }
-
-        .main--right {
-          max-width: 300px;
-          width: 100%;
-        }
-      }
-
-      @media screen and (min-width: 2500px) {
-        .main--right {
-          max-width: 500px;
-          width: 100%;
-        }
-      }
-
       .profile--link--meta strong {
         color: #000 !important;
       }
@@ -1595,6 +1526,44 @@
                         </label>
                       </span>
 
+                      <div class="uploaded--block" style="display: none">
+                        <div class="uploaded--file">
+                          <img src="/img/blog.png" alt="" />
+                          <button type="button" onclick="clearUpload(this);">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#fff"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2.5"
+                                clip-path="url(#o17)"
+                              >
+                                <path
+                                  d="m7.05 7.05 9.9 9.9M7.05 16.95l9.9-9.9"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o17">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                          </button>
+                        </div>
+
+                        <span class="uploaded--error" id="uploadError">
+                          The file exceeds the maximum allowed size. Please
+                          select a smaller file.
+                        </span>
+
+                        <label for="analyzeFile"> Change photo </label>
+                      </div>
+
                       <span class="analyze--formats">
                         JPG, JPEG, PNG, WEBP, HEIC, HEIF, AVIF · up to 25 MB
                       </span>
@@ -1819,6 +1788,176 @@
                       </svg>
                     </button>
                   </form>
+
+                  <div class="analyze--process">
+                    <div class="analyze--process--wrapper">
+                      <img src="img/blog.png" alt="" />
+
+                      <div class="process--content">
+                        <strong class="process--percentage"> 0% </strong>
+                        <b class="process--comment">
+                          Your analysis will be ready soon
+                        </b>
+
+                        <p class="process--status" id="processStatus">
+                          The average analysis time is 10s
+                        </p>
+                      </div>
+                    </div>
+
+                    <svg
+                      class="svg--border"
+                      viewBox="0 0 265 265"
+                      width="265"
+                      height="265"
+                    >
+                      <defs>
+                        <linearGradient
+                          gradientUnits="userSpaceOnUse"
+                          id="lineGradient"
+                          x1="0%"
+                          y1="0%"
+                          x2="100%"
+                          y2="0%"
+                        >
+                          <stop
+                            offset="0%"
+                            stop-color="#22C55E"
+                            stop-opacity="1"
+                          />
+                          <stop
+                            offset="50%"
+                            stop-color="#22C55E"
+                            stop-opacity="1"
+                          ></stop>
+                          <stop
+                            offset="100%"
+                            stop-color="#22C55E"
+                            stop-opacity="0"
+                          >
+                            <animate
+                              id="stopOpacity1"
+                              attributeName="stop-opacity"
+                              from="0"
+                              to="1"
+                              dur="5s"
+                              begin="indefinite"
+                              fill="freeze"
+                            />
+                          </stop>
+
+                          <animate
+                            id="gradX2"
+                            attributeName="x2"
+                            values="0%; 100%;"
+                            dur="15s"
+                            repeatCount="1"
+                            begin="indefinite"
+                            fill="freeze"
+                          />
+                          <animate
+                            id="gradY2"
+                            attributeName="y2"
+                            values="0%; 100%;"
+                            dur="15s"
+                            repeatCount="1"
+                            begin="indefinite"
+                            fill="freeze"
+                          />
+                        </linearGradient>
+
+                        <linearGradient
+                          gradientUnits="userSpaceOnUse"
+                          id="lineGradient2"
+                          x1="0%"
+                          y1="0%"
+                          x2="0%"
+                          y2="100%"
+                        >
+                          <stop
+                            offset="0%"
+                            stop-color="#22C55E"
+                            stop-opacity="1"
+                          />
+                          <stop
+                            offset="50%"
+                            stop-color="#22C55E"
+                            stop-opacity="1"
+                          ></stop>
+                          <stop
+                            offset="100%"
+                            stop-color="#22C55E"
+                            stop-opacity="0"
+                          >
+                            <animate
+                              id="stopOpacity2"
+                              attributeName="stop-opacity"
+                              from="0"
+                              to="1"
+                              dur="5s"
+                              begin="indefinite"
+                              fill="freeze"
+                            />
+                          </stop>
+
+                          <animate
+                            id="grad2Y2"
+                            attributeName="y2"
+                            values="0%; 100%;"
+                            dur="15s"
+                            repeatCount="1"
+                            begin="indefinite"
+                            fill="freeze"
+                          />
+                          <animate
+                            id="grad2X2"
+                            attributeName="x2"
+                            values="0%; 100%;"
+                            dur="15s"
+                            repeatCount="1"
+                            begin="indefinite"
+                            fill="freeze"
+                          />
+                        </linearGradient>
+                      </defs>
+
+                      <path
+                        class="draw"
+                        d="
+                          M 12.5 12.5
+                          A 25 25 0 0 1 28.5 4.5
+                          H 234
+                          A 25 25 0 0 1 260.5 28
+                          V 238
+                          A 25 25 0 0 1 252.5 252.5
+                        "
+                        fill="none"
+                        stroke="url(#lineGradient)"
+                        stroke-dasharray="1000"
+                        pathLength="1000"
+                        stroke-width="8"
+                        stroke-dashoffset="0"
+                      ></path>
+
+                      <path
+                        class="draw"
+                        d="
+                          M 13.5 11.5
+                          A 25 25 0 0 0 4 30
+                          V 233
+                          A 25 25 0 0 0 30 260.5
+                          H 237
+                          A 25 25 0 0 0 253.5 251.5
+                        "
+                        fill="none"
+                        stroke="url(#lineGradient2)"
+                        stroke-dasharray="1000"
+                        pathLength="1000"
+                        stroke-width="8"
+                        stroke-dashoffset="0"
+                      ></path>
+                    </svg>
+                  </div>
 
                   <div class="articles--useful desktopOnly">
                     <h2 class="useful--title">Useful articles</h2>
