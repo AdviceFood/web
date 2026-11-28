@@ -916,9 +916,9 @@ span.utility--num {
     pointer-events: auto;
   }
 
-  .cell-data:hover {
+  .cell-data.high:hover {
     z-index: 2;
-    transform: scale(1.02);
+    transform: scale(1.05);
   }
 
   .activity--diag {
