@@ -1085,6 +1085,8 @@
     </style>
 
     <link rel="stylesheet" href="styles/new.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
   </head>
   <body>
     <header>
@@ -1528,7 +1530,13 @@
 
                       <div class="uploaded--block" style="display: none">
                         <div class="uploaded--file">
-                          <img src="/img/blog.png" alt="" />
+                          <div id="lottie-container"></div>
+                          <div class="process--content">
+                            <strong id="percantage">0%</strong>
+                            <b>Your analysis will be ready&nbsp;soon</b>
+                            <p>The average analysis time is 10s</p>
+                          </div>
+                          <img src="/img/analyze_bg.jpg" alt="" />
                           <button type="button" onclick="clearUpload(this);">
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
@@ -1788,176 +1796,6 @@
                       </svg>
                     </button>
                   </form>
-
-                  <div class="analyze--process">
-                    <div class="analyze--process--wrapper">
-                      <img src="img/blog.png" alt="" />
-
-                      <div class="process--content">
-                        <strong class="process--percentage"> 0% </strong>
-                        <b class="process--comment">
-                          Your analysis will be ready&nbsp;soon
-                        </b>
-
-                        <p class="process--status" id="processStatus">
-                          The average analysis time is 10s
-                        </p>
-                      </div>
-                    </div>
-
-                    <svg
-                      class="svg--border"
-                      viewBox="0 0 265 265"
-                      width="265"
-                      height="265"
-                    >
-                      <defs>
-                        <linearGradient
-                          gradientUnits="userSpaceOnUse"
-                          id="lineGradient"
-                          x1="0%"
-                          y1="0%"
-                          x2="100%"
-                          y2="0%"
-                        >
-                          <stop
-                            offset="0%"
-                            stop-color="#22C55E"
-                            stop-opacity="1"
-                          />
-                          <stop
-                            offset="90%"
-                            stop-color="#22C55E"
-                            stop-opacity="1"
-                          ></stop>
-                          <stop
-                            offset="100%"
-                            stop-color="#22C55E"
-                            stop-opacity="0"
-                          >
-                            <animate
-                              id="stopOpacity1"
-                              attributeName="stop-opacity"
-                              from="0"
-                              to="1"
-                              dur="5s"
-                              begin="indefinite"
-                              fill="freeze"
-                            />
-                          </stop>
-
-                          <animate
-                            id="gradX2"
-                            attributeName="x2"
-                            values="0%; 100%;"
-                            dur="15s"
-                            repeatCount="1"
-                            begin="indefinite"
-                            fill="freeze"
-                          />
-                          <animate
-                            id="gradY2"
-                            attributeName="y2"
-                            values="0%; 100%;"
-                            dur="15s"
-                            repeatCount="1"
-                            begin="indefinite"
-                            fill="freeze"
-                          />
-                        </linearGradient>
-
-                        <linearGradient
-                          gradientUnits="userSpaceOnUse"
-                          id="lineGradient2"
-                          x1="0%"
-                          y1="0%"
-                          x2="0%"
-                          y2="100%"
-                        >
-                          <stop
-                            offset="0%"
-                            stop-color="#22C55E"
-                            stop-opacity="1"
-                          />
-                          <stop
-                            offset="90%"
-                            stop-color="#22C55E"
-                            stop-opacity="1"
-                          ></stop>
-                          <stop
-                            offset="100%"
-                            stop-color="#22C55E"
-                            stop-opacity="0"
-                          >
-                            <animate
-                              id="stopOpacity2"
-                              attributeName="stop-opacity"
-                              from="0"
-                              to="1"
-                              dur="5s"
-                              begin="indefinite"
-                              fill="freeze"
-                            />
-                          </stop>
-
-                          <animate
-                            id="grad2Y2"
-                            attributeName="y2"
-                            values="0%; 100%;"
-                            dur="15s"
-                            repeatCount="1"
-                            begin="indefinite"
-                            fill="freeze"
-                          />
-                          <animate
-                            id="grad2X2"
-                            attributeName="x2"
-                            values="0%; 100%;"
-                            dur="15s"
-                            repeatCount="1"
-                            begin="indefinite"
-                            fill="freeze"
-                          />
-                        </linearGradient>
-                      </defs>
-
-                      <path
-                        class="draw"
-                        d="
-                          M 12.5 12.5
-                          A 25 25 0 0 1 28.5 4.5
-                          H 234
-                          A 25 25 0 0 1 260.5 28
-                          V 238
-                          A 25 25 0 0 1 252.5 252.5
-                        "
-                        fill="none"
-                        stroke="url(#lineGradient)"
-                        stroke-dasharray="1000"
-                        pathLength="1000"
-                        stroke-width="4"
-                        stroke-dashoffset="0"
-                      ></path>
-
-                      <path
-                        class="draw"
-                        d="
-                          M 13.5 11.5
-                          A 25 25 0 0 0 4 30
-                          V 233
-                          A 25 25 0 0 0 30 260.5
-                          H 237
-                          A 25 25 0 0 0 253.25 252
-                        "
-                        fill="none"
-                        stroke="url(#lineGradient2)"
-                        stroke-dasharray="1000"
-                        pathLength="1000"
-                        stroke-width="4"
-                        stroke-dashoffset="0"
-                      ></path>
-                    </svg>
-                  </div>
 
                   <div class="articles--useful desktopOnly">
                     <h2 class="useful--title">Useful articles</h2>
