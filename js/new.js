@@ -41,6 +41,7 @@ function startBorderAnimation(svg = document.querySelector(".svg--border")) {
 
   document.querySelectorAll("svg.svg--border path").forEach((path) => {
     path.classList.add("play");
+    setTimeout(() => path.classList.add("finish"), 31000 || 0);
   });
 
   ids.forEach((id) => {
