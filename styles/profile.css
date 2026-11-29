@@ -1417,6 +1417,22 @@ span.utility--num {
     justify-content: space-between;
     gap: 70px;
   }
+
+  .diag--info strong {
+    margin-top: 55px;
+  }
+
+  .diag--subtitle {
+    white-space: nowrap;
+  }
+
+  .diag--graph {
+    max-width: 480px;
+  }
+
+  span.cell--day {
+    font-weight: 700;
+  }
 }
 
 @media screen and (min-width: 1700px) {
@@ -1431,6 +1447,16 @@ span.utility--num {
 
   .profile--header {
     gap: 70px;
+  }
+
+  .activity--calendar {
+    width: 480px;
+    min-width: 480px;
+  }
+
+  .activity--diag {
+    flex: 0 0 calc(100% - 510px);
+    gap: 90px;
   }
 }
 
