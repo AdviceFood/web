@@ -739,8 +739,9 @@ span.utility--num {
     flex-direction: column;
     gap: 8px;
     margin-top: 0;
-    min-width: 100px;
+    min-width: 108px;
     align-items: start;
+    width: 108px;
   }
 
   .calendar--field {
@@ -753,6 +754,7 @@ span.utility--num {
 
   p.stats--text {
     font-size: 1rem;
+    white-space: nowrap;
   }
 
   .activity--calendar {
@@ -1432,6 +1434,10 @@ span.utility--num {
 
   span.cell--day {
     font-weight: 700;
+  }
+
+  .diag--subtitle {
+    margin-top: 4px;
   }
 }
 
