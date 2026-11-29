@@ -268,13 +268,21 @@ span.cell--day {
 
 .cell-data {
   position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.cell--data--block {
   background: #f3f4f3;
   border-radius: 5px;
   border: 1px solid #00000008;
   aspect-ratio: 1;
   width: 100%;
+  transition: 0.15s;
+  -webkit-transition: 0.15s;
 }
-.cell-data.high {
+
+.cell-data.high .cell--data--block {
   background: #22c55e;
 }
 
@@ -918,7 +926,15 @@ span.utility--num {
 
   .cell-data.high:hover {
     z-index: 2;
-    transform: scale(1.05);
+  }
+
+  .cell-data.high:hover .cell--data--block {
+    transform: scale(1.2);
+  }
+
+  .cell-data.high {
+    transition: 0.15s transform;
+    -webkit-transition: 0.15s transform;
   }
 
   .activity--diag {
@@ -994,6 +1010,10 @@ span.utility--num {
 
   .diag--info strong {
     margin-top: 35px;
+  }
+
+  p.calendar--subtitle {
+    width: 100%;
   }
 }
 
