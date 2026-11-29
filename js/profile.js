@@ -32,3 +32,11 @@ document.addEventListener("click", function (e) {
 
   e.preventDefault();
 });
+
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".history--expander")) {
+    document
+      .querySelectorAll(".expander--list")
+      .forEach((f) => f.classList.remove("open"));
+  }
+});
