@@ -676,6 +676,10 @@ span.utility--num {
   color: white;
 }
 
+p.calendar--subtitle.ninty {
+  display: none;
+}
+
 @media screen and (min-width: 650px) {
   .profile--meta picture {
     width: 125px;
@@ -1439,6 +1443,69 @@ span.utility--num {
   .diag--subtitle {
     margin-top: 4px;
   }
+
+  .activity--diag {
+    min-height: 270px;
+    height: auto;
+  }
+
+  .activity--calendar {
+    min-height: 270px;
+    height: auto;
+  }
+
+  .activity--calendar {
+    width: 480px;
+    min-width: 480px;
+  }
+
+  .activity--diag {
+    flex: 0 0 calc(100% - 510px);
+    gap: 90px;
+  }
+
+  p.stats--text {
+    font-size: 0.875rem;
+  }
+
+  strong.stats--value {
+    font-size: 1.25rem;
+  }
+
+  .calendar--stats {
+    min-width: 101px;
+    width: 101px;
+  }
+
+  p.calendar--subtitle.seventy {
+    display: none;
+  }
+
+  p.calendar--subtitle.ninty {
+    display: block;
+    margin-bottom: 35px;
+  }
+
+  .cell-data:nth-child(n + 12) {
+    display: block;
+  }
+
+  .diag--info strong {
+    margin-top: 36px;
+  }
+
+  .diag--graph {
+    margin-top: 60px;
+  }
+
+  .diag--compare span.compare {
+    margin-top: 50px;
+  }
+
+  .activity--calendar,
+  .activity--diag {
+    height: 280px;
+  }
 }
 
 @media screen and (min-width: 1700px) {
@@ -1449,6 +1516,10 @@ span.utility--num {
 
   li.profile--streak {
     flex: 0 0 188px;
+  }
+
+  li.profile--streak {
+    padding: 15px 20px;
   }
 
   .profile--header {
@@ -1466,16 +1537,37 @@ span.utility--num {
   }
 
   p.stats--text {
-    font-size: 1.125rem;
+    font-size: 0.875rem;
   }
 
   strong.stats--value {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
   }
 
   .calendar--stats {
-    min-width: 128px;
-    width: 128px;
+    min-width: 101px;
+    width: 101px;
+  }
+
+  p.calendar--subtitle.seventy {
+    display: none;
+  }
+
+  p.calendar--subtitle.ninty {
+    display: block;
+    margin-bottom: 35px;
+  }
+
+  .cell-data:nth-child(n + 12) {
+    display: block;
+  }
+
+  .diag--info strong {
+    margin-top: 36px;
+  }
+
+  .diag--graph {
+    margin-top: 60px;
   }
 }
 
