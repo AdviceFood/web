@@ -1464,6 +1464,19 @@ span.utility--num {
     flex: 0 0 calc(100% - 510px);
     gap: 90px;
   }
+
+  p.stats--text {
+    font-size: 1.125rem;
+  }
+
+  strong.stats--value {
+    font-size: 1.5rem;
+  }
+
+  .calendar--stats {
+    min-width: 128px;
+    width: 128px;
+  }
 }
 
 @media screen and (min-width: 1740px) {
