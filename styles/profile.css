@@ -1516,6 +1516,11 @@ p.calendar--subtitle.ninty {
 
   li.profile--streak {
     flex: 0 0 188px;
+    height: 125px;
+  }
+
+  .streak--icon {
+    margin-bottom: auto;
   }
 
   li.profile--streak {
