@@ -1101,8 +1101,8 @@ a.view--all:active {
   margin-left: auto;
   margin-right: auto;
   position: relative;
-  transition: 0.3s;
-  -webkit-transition: 0.3s;
+  transition: 0.3s ease-in-out;
+  -webkit-transition: 0.3s ease-in-out;
 }
 
 .uploaded--file img {
@@ -1110,6 +1110,8 @@ a.view--all:active {
   height: 150px;
   aspect-ratio: 1;
   object-fit: cover;
+  transition: 0.3s ease-in-out;
+  -webkit-transition: 0.3s ease-in-out;
 }
 
 .uploaded--file button {
@@ -1247,8 +1249,8 @@ form.analyzeForm.process .uploaded--file img {
   top: calc(50% - 10px);
   transform: translate(-50%, calc(-50% + 10px));
   transition:
-    width 0.7s ease-in,
-    height 0.7s ease-in,
+    width 0.7s ease-in-out,
+    height 0.7s ease-in-out,
     filter 0.7s ease-in-out;
 }
 
@@ -1426,6 +1428,61 @@ svg:has(.draw.play.finish) {
 
   .analyze--process--wrapper {
     border-radius: 35px;
+  }
+}
+
+@media screen and (min-width: 850px) {
+  header .header--inner {
+    background: unset;
+    padding-bottom: 36px;
+  }
+
+  ul.nav--list li a:active {
+    background: #22c55e;
+    color: white;
+    font-weight: 700;
+  }
+
+  .nav--list li a:has(.svg--transition) b {
+    opacity: 1;
+  }
+
+  ul.nav--list li a:active b {
+    font-weight: 700;
+    color: white;
+  }
+
+  .svg--transition svg:last-child {
+    display: none;
+  }
+
+  ul.nav--list li:not(.active) a:active svg path {
+    stroke: white;
+  }
+
+  ul.nav--list li.active a {
+    color: white;
+  }
+
+  ul.nav--list li.active a {
+    background: #22c55e;
+  }
+
+  ul.nav--list li.active a b {
+    font-weight: 700;
+  }
+
+  li.active .svg--transition svg:first-child {
+    opacity: 1;
+  }
+
+  li.active .svg--transition svg:first-child path {
+    stroke: white;
+  }
+
+  ul.nav--list li#homeLink.active a svg path {
+    stroke: white;
+    fill: none;
   }
 }
 
