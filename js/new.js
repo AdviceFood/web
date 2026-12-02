@@ -52,5 +52,15 @@ const anim = lottie.loadAnimation({
   renderer: "svg",
   loop: false,
   autoplay: false,
-  path: "../videos/loadanalysis.json",
+  path: "videos/loadanalysis.json",
+});
+
+const headerLinks = document.querySelectorAll("ul.nav--list li");
+
+headerLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    for (let i = 0; i < headerLinks.length; i++)
+      headerLinks[i].classList.remove("active");
+    link.classList.add("active");
+  });
 });
