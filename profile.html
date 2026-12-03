@@ -1022,12 +1022,6 @@
           order: 2;
         }
 
-        main .container {
-          display: flex;
-          flex-direction: row;
-          gap: 30px;
-        }
-
         .main--inner .analyze__photo--comment {
           display: none;
         }
@@ -1551,6 +1545,14 @@
         <section class="section--profile">
           <div class="container">
             <div class="section--inner">
+              <div class="profile--preinfo desktopOnly">
+                <strong>Your Profile</strong>
+                <p>
+                  Track your food journey, view your stats and get the most out
+                  of AdviceFood.
+                </p>
+              </div>
+
               <div class="profile--header">
                 <div class="profile--meta">
                   <picture>
@@ -1667,7 +1669,8 @@
                   </strong>
 
                   <div class="diag--compare">
-                    <span>This week</span> ·
+                    <span class="mob">This week ·</span>
+                    <span class="desktopOnly">Your activity this week</span>
                     <span class="compare">+3 vs. previous week</span>
                   </div>
                 </div>
@@ -1678,13 +1681,13 @@
                       <span>20</span>
                     </div>
                     <div class="diag--row">
-                      <span>20</span>
+                      <span>15</span>
                     </div>
                     <div class="diag--row">
-                      <span>20</span>
+                      <span>10</span>
                     </div>
                     <div class="diag--row">
-                      <span>20</span>
+                      <span>5</span>
                     </div>
                   </div>
 
@@ -1695,27 +1698,27 @@
                     </div>
                     <div class="diag--col" style="height: 20%">
                       <span>20</span>
-                      <b>Mon</b>
+                      <b>Tue</b>
                     </div>
                     <div class="diag--col" style="height: 100%">
                       <span>20</span>
-                      <b>Mon</b>
+                      <b>Wed</b>
                     </div>
                     <div class="diag--col" style="height: 80%">
                       <span>20</span>
-                      <b>Mon</b>
+                      <b>Thu</b>
                     </div>
                     <div class="diag--col" style="height: 60%">
                       <span>20</span>
-                      <b>Mon</b>
+                      <b>Fri</b>
                     </div>
                     <div class="diag--col" style="height: 50%">
                       <span>20</span>
-                      <b>Mon</b>
+                      <b>Sat</b>
                     </div>
                     <div class="diag--col" style="height: 17%">
                       <span>20</span>
-                      <b>Mon</b>
+                      <b>Sun</b>
                     </div>
                   </div>
                 </div>
@@ -1723,8 +1726,13 @@
 
               <div class="activity--calendar">
                 <h2 class="calendar--title">Activity calendar</h2>
-                <p class="calendar--subtitle">
-                  Your food analysis activity over the last 70 days
+                <p class="calendar--subtitle seventy">
+                  Your food analysis activity over&nbsp;the&nbsp;last
+                  70&nbsp;days
+                </p>
+                <p class="calendar--subtitle ninty">
+                  Your food analysis activity over&nbsp;the&nbsp;last
+                  90&nbsp;days
                 </p>
 
                 <div class="calendar--wrapper">
@@ -1732,6 +1740,7 @@
                     <div class="calendar--line">
                       <span class="cell--day">Mon</span>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1740,6 +1749,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1748,6 +1758,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1756,6 +1767,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1764,22 +1776,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data high">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1788,6 +1785,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1796,6 +1794,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1804,6 +1803,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1812,6 +1812,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1820,6 +1821,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1828,17 +1830,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="calendar--line">
-                      <span class="cell--day">Mon</span>
-                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1847,6 +1839,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1855,86 +1848,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1944,8 +1858,9 @@
                       </div>
                     </div>
                     <div class="calendar--line">
-                      <span class="cell--day">Mon</span>
+                      <span class="cell--day">Tue</span>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1954,6 +1869,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1962,6 +1878,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1970,6 +1887,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1978,6 +1896,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1986,6 +1905,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -1994,6 +1914,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2002,6 +1923,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2010,6 +1932,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2018,6 +1941,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2026,6 +1950,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2034,6 +1959,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2042,113 +1968,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="calendar--line">
-                      <span class="cell--day">Mon</span>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2158,8 +1978,9 @@
                       </div>
                     </div>
                     <div class="calendar--line">
-                      <span class="cell--day">Mon</span>
+                      <span class="cell--day">Wed</span>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2168,6 +1989,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2176,6 +1998,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2184,6 +2007,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2192,6 +2016,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2200,6 +2025,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2208,6 +2034,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2216,6 +2043,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2224,6 +2052,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2232,6 +2061,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2240,6 +2070,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2248,6 +2079,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2256,113 +2088,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="calendar--line">
-                      <span class="cell--day">Mon</span>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
-                        <div class="cell--expand">
-                          <p class="cell--date">
-                            <time datetime="2026-11-19">19.11.2026</time>
-                            3 analysis
-                          </p>
-                        </div>
-                      </div>
-                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2372,8 +2098,9 @@
                       </div>
                     </div>
                     <div class="calendar--line">
-                      <span class="cell--day">Mon</span>
+                      <span class="cell--day">Thu</span>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2382,6 +2109,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2390,6 +2118,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2398,6 +2127,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2406,6 +2136,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2414,6 +2145,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2422,6 +2154,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2430,6 +2163,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2438,6 +2172,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2446,6 +2181,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2454,6 +2190,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2462,6 +2199,7 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2470,6 +2208,367 @@
                         </div>
                       </div>
                       <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="calendar--line">
+                      <span class="cell--day">Fri</span>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="calendar--line">
+                      <span class="cell--day">Sat</span>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="calendar--line">
+                      <span class="cell--day">Sun</span>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
+                        <div class="cell--expand">
+                          <p class="cell--date">
+                            <time datetime="2026-11-19">19.11.2026</time>
+                            3 analysis
+                          </p>
+                        </div>
+                      </div>
+                      <div class="cell-data">
+                        <div class="cell--data--block"></div>
                         <div class="cell--expand">
                           <p class="cell--date">
                             <time datetime="2026-11-19">19.11.2026</time>
@@ -2496,12 +2595,12 @@
                       <p class="stats--text">Active days</p>
                     </div>
                     <div class="stats--block">
-                      <strong class="stats--value">48</strong>
-                      <p class="stats--text">Active days</p>
+                      <strong class="stats--value">125</strong>
+                      <p class="stats--text">Total analyses</p>
                     </div>
                     <div class="stats--block">
-                      <strong class="stats--value">48</strong>
-                      <p class="stats--text">Active days</p>
+                      <strong class="stats--value">8</strong>
+                      <p class="stats--text">Best day streak</p>
                     </div>
                   </div>
                 </div>
@@ -2517,7 +2616,7 @@
               <p class="history--subtitle">Your latest food analyses</p>
 
               <ul class="history--list">
-                <li class="history--item">
+                <li class="history--item" data-time="${items[i].timestamp}">
                   <a href="#" class="history--link">
                     <div class="history--img">
                       <picture>
@@ -2532,17 +2631,132 @@
                     </div>
                     <div class="history--info">
                       <div class="history--meta">
-                        <strong>Shawarma with chicken</strong>
+                        <strong>${items[i].title}</strong>
                         <span class="history--date"> 11 Oct 2026 · 19:36 </span>
                       </div>
 
+                      <div class="history--expander desktopOnly">
+                        <span onclick="expandInfo(this);">
+                          <span></span>
+                        </span>
+
+                        <ul class="expander--list">
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#000"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o11)"
+                              >
+                                <path
+                                  d="M7 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1"
+                                />
+                                <path
+                                  d="M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97L9 12v3h3zM16 5l3 3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o11">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Edit name
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g clip-path="url(#o12)">
+                                <path
+                                  stroke="#000"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  d="M9 7h6m-6 4h6m-2 4h2M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2z"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o12">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Create a recipe
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#e53935"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o13)"
+                              >
+                                <path
+                                  d="M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o13">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Delete analysis
+                          </li>
+                        </ul>
+                      </div>
+
                       <div class="history--utility">
-                        <span class="utility--num">32</span>
+                        <span class="utility--num">72</span>
+
+                        <div class="utility--meta desktopOnly">
+                          The utility index
+                          <span>Average</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history--kcal desktopOnly">
+                      <div class="kcal--block">
+                        <b>436 kcal</b>
+                        per serving
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        protein
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        fats
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        carbs
                       </div>
                     </div>
                   </a>
                 </li>
-                <li class="history--item">
+                <li class="history--item" data-time="${items[i].timestamp}">
                   <a href="#" class="history--link">
                     <div class="history--img">
                       <picture>
@@ -2557,17 +2771,132 @@
                     </div>
                     <div class="history--info">
                       <div class="history--meta">
-                        <strong>Shawarma with chicken</strong>
+                        <strong>${items[i].title}</strong>
                         <span class="history--date"> 11 Oct 2026 · 19:36 </span>
                       </div>
 
+                      <div class="history--expander desktopOnly">
+                        <span onclick="expandInfo(this);">
+                          <span></span>
+                        </span>
+
+                        <ul class="expander--list">
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#000"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o111)"
+                              >
+                                <path
+                                  d="M7 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1"
+                                />
+                                <path
+                                  d="M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97L9 12v3h3zM16 5l3 3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o111">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Edit name
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g clip-path="url(#121)">
+                                <path
+                                  stroke="#000"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  d="M9 7h6m-6 4h6m-2 4h2M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2z"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o121">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Create a recipe
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#e53935"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o131)"
+                              >
+                                <path
+                                  d="M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o131">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Delete analysis
+                          </li>
+                        </ul>
+                      </div>
+
                       <div class="history--utility">
-                        <span class="utility--num">32</span>
+                        <span class="utility--num">72</span>
+
+                        <div class="utility--meta desktopOnly">
+                          The utility index
+                          <span>Average</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history--kcal desktopOnly">
+                      <div class="kcal--block">
+                        <b>436 kcal</b>
+                        per serving
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        protein
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        fats
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        carbs
                       </div>
                     </div>
                   </a>
                 </li>
-                <li class="history--item">
+                <li class="history--item" data-time="${items[i].timestamp}">
                   <a href="#" class="history--link">
                     <div class="history--img">
                       <picture>
@@ -2582,12 +2911,267 @@
                     </div>
                     <div class="history--info">
                       <div class="history--meta">
-                        <strong>Shawarma with chicken</strong>
+                        <strong>${items[i].title}</strong>
                         <span class="history--date"> 11 Oct 2026 · 19:36 </span>
                       </div>
 
+                      <div class="history--expander desktopOnly">
+                        <span onclick="expandInfo(this);">
+                          <span></span>
+                        </span>
+
+                        <ul class="expander--list">
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#000"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o112)"
+                              >
+                                <path
+                                  d="M7 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1"
+                                />
+                                <path
+                                  d="M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97L9 12v3h3zM16 5l3 3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o112">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Edit name
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g clip-path="url(#o122)">
+                                <path
+                                  stroke="#000"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  d="M9 7h6m-6 4h6m-2 4h2M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2z"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o122">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Create a recipe
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#e53935"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o132)"
+                              >
+                                <path
+                                  d="M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o132">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Delete analysis
+                          </li>
+                        </ul>
+                      </div>
+
                       <div class="history--utility">
-                        <span class="utility--num">32</span>
+                        <span class="utility--num">72</span>
+
+                        <div class="utility--meta desktopOnly">
+                          The utility index
+                          <span>Average</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history--kcal desktopOnly">
+                      <div class="kcal--block">
+                        <b>436 kcal</b>
+                        per serving
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        protein
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        fats
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        carbs
+                      </div>
+                    </div>
+                  </a>
+                </li>
+                <li class="history--item" data-time="${items[i].timestamp}">
+                  <a href="#" class="history--link">
+                    <div class="history--img">
+                      <picture>
+                        <img src="img/blog.png" alt="" />
+                      </picture>
+                      <div class="history--img--line">
+                        <span>435 kcal</span>
+                        <span>58g</span>
+                        <span>58g</span>
+                        <span>58g</span>
+                      </div>
+                    </div>
+                    <div class="history--info">
+                      <div class="history--meta">
+                        <strong>${items[i].title}</strong>
+                        <span class="history--date"> 11 Oct 2026 · 19:36 </span>
+                      </div>
+
+                      <div class="history--expander desktopOnly">
+                        <span onclick="expandInfo(this);">
+                          <span></span>
+                        </span>
+
+                        <ul class="expander--list">
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#000"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o113)"
+                              >
+                                <path
+                                  d="M7 7H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-1"
+                                />
+                                <path
+                                  d="M20.385 6.585a2.1 2.1 0 0 0-2.97-2.97L9 12v3h3zM16 5l3 3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o113">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Edit name
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g clip-path="url(#o123)">
+                                <path
+                                  stroke="#000"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"
+                                  stroke-width="2"
+                                  d="M9 7h6m-6 4h6m-2 4h2M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2z"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o123">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Create a recipe
+                          </li>
+                          <li>
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#e53935"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                clip-path="url(#o133)"
+                              >
+                                <path
+                                  d="M4 7h16M10 11v6M14 11v6M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-12M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o133">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                            Delete analysis
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="history--utility">
+                        <span class="utility--num">72</span>
+
+                        <div class="utility--meta desktopOnly">
+                          The utility index
+                          <span>Average</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history--kcal desktopOnly">
+                      <div class="kcal--block">
+                        <b>436 kcal</b>
+                        per serving
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        protein
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        fats
+                      </div>
+
+                      <div class="kcal--block">
+                        <b>50g</b>
+                        carbs
                       </div>
                     </div>
                   </a>
@@ -2625,6 +3209,6 @@
       </div>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/profile.js"></script>
   </body>
 </html>
