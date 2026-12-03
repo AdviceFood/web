@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Analysis</title>
+    <title>New analysis</title>
 
     <link rel="stylesheet" href="styles/style.css" />
 
@@ -1079,81 +1079,14 @@
         cursor: pointer;
       }
 
-      @media screen and (min-width: 2250px) {
-        .analyze__photo--wrapper {
-          width: 450px;
-        }
-
-        .analyze--dish h1 {
-          font-size: 3rem;
-        }
-
-        .analyze--dish p {
-          font-size: 1.375rem;
-        }
-
-        .analyze__utility--container .utility--diag {
-          width: 150px;
-          height: 150px;
-          font-size: 3rem;
-        }
-
-        .utility--title h2 {
-          font-size: 2rem;
-        }
-
-        .utility--info p {
-          font-size: 1.5rem;
-          margin-top: 5px;
-        }
-
-        .cal--total strong {
-          font-size: 1.75rem;
-        }
-
-        .analyze--calories strong span {
-          font-size: 1.25rem;
-        }
-
-        .cal--flex strong {
-          font-size: 1.5rem;
-        }
-
-        .cal--flex {
-          margin-top: 20px;
-        }
-
-        .analyze--dish {
-          margin-bottom: 30px;
-        }
-
-        .analyze__photo--comment h3 {
-          font-size: 1.5rem;
-        }
-
-        .analyze__photo--comment p {
-          font-size: 1.25rem;
-        }
-
-        .main--right {
-          max-width: 300px;
-          width: 100%;
-        }
-      }
-
-      @media screen and (min-width: 2500px) {
-        .main--right {
-          max-width: 500px;
-          width: 100%;
-        }
-      }
-
       .profile--link--meta strong {
         color: #000 !important;
       }
     </style>
 
     <link rel="stylesheet" href="styles/new.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
   </head>
   <body>
     <header>
@@ -1594,6 +1527,50 @@
                           />
                         </label>
                       </span>
+
+                      <div class="uploaded--block" style="display: none">
+                        <div class="uploaded--file">
+                          <div id="lottie-container"></div>
+                          <div class="process--content">
+                            <strong id="percantage">0%</strong>
+                            <b>Your analysis will be ready&nbsp;soon</b>
+                            <p>The average analysis time is 10s</p>
+                          </div>
+                          <img src="img/analyze_bg.jpg" alt="" />
+                          <button type="button" onclick="clearUpload(this);">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              fill="none"
+                            >
+                              <g
+                                stroke="#fff"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2.5"
+                                clip-path="url(#o17)"
+                              >
+                                <path
+                                  d="m7.05 7.05 9.9 9.9M7.05 16.95l9.9-9.9"
+                                />
+                              </g>
+                              <defs>
+                                <clipPath id="o17">
+                                  <path fill="#fff" d="M0 0h24v24H0z" />
+                                </clipPath>
+                              </defs>
+                            </svg>
+                          </button>
+                        </div>
+
+                        <span class="uploaded--error" id="uploadError">
+                          The file exceeds the maximum allowed size. Please
+                          select a smaller file.
+                        </span>
+
+                        <label for="analyzeFile"> Change photo </label>
+                      </div>
 
                       <span class="analyze--formats">
                         JPG, JPEG, PNG, WEBP, HEIC, HEIF, AVIF · up to 25 MB
